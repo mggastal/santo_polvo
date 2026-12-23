@@ -2,27 +2,27 @@
   "cliente": "Polvo",
   "cor": "#7c3aed",
   "letra": "P",
-  "atualizado": "22/12/2026",
+  "atualizado": "23/12/2026",
   "meta": {
     "cplBom": 14.0,
     "cplMedio": 20.0,
     "d1": {
-      "spend": 62.23,
+      "spend": 62.26,
       "leads": 1,
-      "cpl": 62.23
+      "cpl": 62.26
     },
     "d7": {
-      "spend": 287.55,
+      "spend": 287.58,
       "leads": 13,
       "cpl": 22.12
     },
     "d14": {
-      "spend": 586.44,
+      "spend": 586.47,
       "leads": 26,
       "cpl": 22.56
     },
     "d30": {
-      "spend": 1099.33,
+      "spend": 1099.36,
       "leads": 47,
       "cpl": 23.39
     }
